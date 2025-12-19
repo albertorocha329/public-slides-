@@ -8,3 +8,5 @@ Welcome! This repository hosts slide decks and materials from my public presenta
 
 ## How to View
 Click on any file name in the list above to view the slides directly in your browser.
+
+* **[The Digital Echo Accountability](The_Digital_Echo_Accountability.pdf)**
